@@ -1,0 +1,2 @@
+a(MgO)= 4.246223638728226
+{'E_surface': np.float64(-160.80771775932794), 'E_Cu_surface': np.float64(-161.77390818245763), 'E_Cu_atom': np.float64(-0.0627697253503886), 'wall_s': 10183.1, 'converged_flag': 'CHECK *_txt for SCF convergence', 'dE_ads_eV': np.float64(-0.9034206977792962)}

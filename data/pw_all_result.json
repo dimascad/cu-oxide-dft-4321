@@ -1,0 +1,8 @@
+{
+ "E_surface": -160.80771775932794,
+ "E_Cu_surface": -161.77390818245763,
+ "E_Cu_atom": -0.0627697253503886,
+ "wall_s": 10183.1,
+ "converged_flag": "CHECK *_txt for SCF convergence",
+ "dE_ads_eV": -0.9034206977792962
+}

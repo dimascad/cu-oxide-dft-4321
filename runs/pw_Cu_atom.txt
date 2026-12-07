@@ -1,0 +1,286 @@
+  __  _  _
+ | _ |_)|_||  |
+ |__||  | ||/\| - 26.7.0
+
+User:   <user>@<host>
+Date:   Tue Nov 24 23:08:31 2026
+Arch:   arm64
+Pid:    74921
+CWD:    ~/air_pilot
+units:  Angstrom and eV
+cores:  1
+OpenMP: False
+
+Versions:
+  Python: 3.12.12
+  ASE:    3.29.0
+  Numpy:  2.5.3
+  Scipy:  1.18.1
+  Libxc:  7.1.2
+
+Paths:
+  gpaw:  ~/venvs/gpaw/lib/python3.12/site-packages/gpaw
+  _gpaw: ~/venvs/gpaw/lib/python3.12/site-packages/
+        _gpaw.cpython-312-darwin.so
+  ase:   ~/venvs/gpaw/lib/python3.12/site-packages/ase
+  numpy: ~/venvs/gpaw/lib/python3.12/site-packages/numpy
+  scipy: ~/venvs/gpaw/lib/python3.12/site-packages/scipy
+
+Git-hashes:
+
+OMP_NUM_THREADS: 
+
+
+Environment variables:
+  GPAW_CPUPY:          False
+  GPAW_DEBUG:          False
+  GPAW_MPI_BACKEND:    serial
+  GPAW_MPI_OPTIONS:    None
+  GPAW_NO_C_EXTENSION: False
+  GPAW_NO_GPU_MPI:     False
+  GPAW_TRACE:          False
+  GPAW_USE_GPUS:       False
+
+Input parameters:
+  mode=PW(ecut=400.0),
+  convergence={'density': 1e-05},
+  kpts=MonkhorstPack(size=array([1, 1, 1])),
+  maxiter=200,
+  occupations=Occupations(name='fermi-dirac', width=0.05),
+  spinpol=True,
+  xc=XC(name='PBE')
+
+Diagonalizing LCAO Hamiltonian
+Converting LCAO to pw mode
+           .------------------------------------.  
+          /|                                    |  
+         / |                                    |  
+        /  |                                    |  
+       /   |                                    |  
+      /    |                                    |  
+     /     |                                    |  
+    /      |                                    |  
+   /       |                                    |  
+  /        |                                    |  
+ *         |                                    |  
+ |         |                                    |  
+ |         |                                    |  
+ |         |                                    |  
+ |         |                                    |  
+ |         |            Cu                      |  
+ |         |                                    |  
+ |         |                                    |  
+ |         |                                    |  
+ |         |                                    |  
+ |         |                                    |  
+ |         .------------------------------------.  
+ |        /                                    /   
+ |       /                                    /    
+ |      /                                    /     
+ |     /                                    /      
+ |    /                                    /       
+ |   /                                    /        
+ |  /                                    /         
+ | /                                    /          
+ |/                                    /           
+ *------------------------------------*            
+
+Atoms  # Å, Bohr magnetons
+|   | symbol |        x |        y |        z |    initial magnetic moments |
+|---|--------|----------|----------|----------|-----------------------------|
+| 0 |     Cu | 7.500000 | 8.000000 | 8.500000 | ( 0.0000,  0.0000,  1.0000) |
+
+
+Unit cell  # Å
+| periodic |         x |         y |         z |   lengths |    angles |
+|----------|-----------|-----------|-----------|-----------|-----------|
+|       no | 15.000000 |  0.000000 |  0.000000 | 15.000000 | 90.000000 |
+|       no |  0.000000 | 16.000000 |  0.000000 | 16.000000 | 90.000000 |
+|       no |  0.000000 |  0.000000 | 17.000000 | 17.000000 | 90.000000 |
+
+
+Number of symmetries: 8
+Symmetry operations  # r_c * U_cc + t_c -> r_c
+|   | kind |            matrix            |
+|---|------|------------------------------|
+| 0 |  E   |  1, 0, 0,  0, 1, 0,  0, 0, 1 |
+| 1 |  σ   |  1, 0, 0,  0, 1, 0,  0, 0,-1 |
+| 2 |  σ   |  1, 0, 0,  0,-1, 0,  0, 0, 1 |
+| 3 |  C2  |  1, 0, 0,  0,-1, 0,  0, 0,-1 |
+| 4 |  σ   | -1, 0, 0,  0, 1, 0,  0, 0, 1 |
+| 5 |  C2  | -1, 0, 0,  0, 1, 0,  0, 0,-1 |
+| 6 |  C2  | -1, 0, 0,  0,-1, 0,  0, 0, 1 |
+| 7 |  i   | -1, 0, 0,  0,-1, 0,  0, 0,-1 |
+
+BZ-sampling:
+  Number of BZ points: 1
+  Number of IBZ points: 1
+
+  Monkhorst-Pack size: [1, 1, 1]
+  Monkhorst-Pack shift: [0, 0, 0]
+
+K-points  # in reciprocal-cell coordinates
+|   |                                coordinates |     weight |
+|---|--------------------------------------------|------------|
+| 0 | (  0.00000000,   0.00000000,   0.00000000) | 1.00000000 |
+
+Plane wave coefficients: 37018
+Cutoff: 400.0 eV
+
+Spin-components: 2 (collinear spins)
+Bands:           9
+Projectors:      6
+Spin-degeneracy: 1
+Datatype:        float64
+
+Memory:
+  Storage: CPU
+  Wave functions: 10_661_184 bytes (10_661_184 per core)
+  Projectors: 9_476_608 bytes (9_476_608 per core)
+
+Parallelization:
+  kpt:    1
+  domain: 1
+  band:   1
+
+Density:
+  Valence electrons: 11.0
+  Components: 2
+  Grid points: [70 75 80]
+  Charge: 0.0  # |e|
+
+Potential:
+  Grid points: [70 75 80]
+
+species:
+  Cu:
+    name:    Copper
+    id:      f1c4d45d90492f1bbfdcb091e8418fdf
+    Z:       29.0
+    valence: 11
+    core:    18
+    charge:  0.0  # [|e|]
+    file:    ~/venvs/gpaw/lib/python3.12/site-packages/gpaw_data/setups/Cu.PBE.gz
+    compensation charges:
+      type: gauss
+      rc: 0.33  # [Å]
+      lmax: 2
+    cutoffs:
+      filter: 2.06  # [Å]
+      core: 2.43  # [Å]
+    projectors
+    | kind |    occ | energy [eV] | rcut [Å] |
+    |------|--------|-------------|----------|
+    |   4s |  1.000 |      -4.609 |    1.164 |
+    |   4p |  0.000 |      -0.698 |    1.164 |
+    |   3d | 10.000 |      -5.039 |    1.058 |
+    |    s |        |      22.603 |    1.164 |
+    |    p |        |      26.513 |    1.164 |
+    |    d |        |      22.172 |    1.058 |
+  
+    Using partial waves for Cu as LCAO basis
+
+Reference energy: -45021.451841  # eV
+
+eigensolver:
+  PPCG
+  Converge bands: occupied
+  niter=2
+  
+density mixing:
+  MSR1-Mixer
+  Pratt-step length: 0.05
+  Maximum mixing coefficient: 0.75
+  Old densities: 10
+  SVD Regularization: 0.005
+  Good broyden scale: 1.0
+  Trust region scale: 1.0
+  Backstep threshold: 4.0
+  History deletion threshold: 6.0
+  Fourier metric: weight=20.0, sigma=0.015
+  
+occupation numbers:
+  Fermi-Dirac:
+    width: 0.0500  # eV
+  
+
+poisson solver:
+  ecut: 3200.0  # eV
+
+xc functional:
+  name: PBE with 2 nearest neighbor stencil
+
+Initialization done in: 2.825 s
+
+convergence criteria:
+- Maximum integral of absolute [dens]ity change: 1e-05 electrons / valence electron
+- Maximum [total energy] change in last 3 cyles: 0.0005 eV / valence electron
+- Maximum integral of absolute [eigenst]ate change: 4e-08 eV^2 / valence electron
+maximum number of iterations: 200
+
+SCF iterations
+|iter     |     time |      energy | eigst |  dens |  magmom |
+|---------|----------|-------------|-------|-------|---------|
+|iter:   1| 23:08:36 |   -0.053249 | -1.13 |       |  +0.9889|
+|iter:   2| 23:08:41 |   -0.055065 | -3.03 | -1.76 |  +0.9894|
+|iter:   3| 23:08:45 |   -0.063685 | -2.31 | -1.78 |  +0.9985|
+|iter:   4| 23:08:55 |   -0.062692 | -2.52 | -2.14 |  +0.9983|
+|iter:   5| 23:09:40 |   -0.062781c| -3.31 | -2.29 |  +0.9998|
+|iter:   6| 23:10:34 |   -0.062770c| -4.82 | -2.84 |  +1.0000|
+|iter:   7| 23:10:55 |   -0.062769c| -5.95 | -4.02 |  +1.0000|
+|iter:   8| 23:11:30 |   -0.062769c| -7.15 | -4.31 |  +0.9999|
+|iter:   9| 23:12:06 |   -0.062770c| -7.41c| -4.42 |  +0.9999|
+|iter:  10| 23:12:57 |   -0.062770c| -7.83c| -5.33c|  +0.9999|
+
+Converged in 10 steps
+SCF loop duration: 263.775 s (26.378 s/step)
+Energy contributions relative to reference atoms: (reference = -45021.451841)
+
+Energy contributions:
+  Kinetic:           0.085269
+  Coulomb:          -0.102066
+  Zero:              0.163799
+  External:          0.000000
+  Xc:               -0.209443
+  Entropy:          -0.000657
+  Spinorbit:         0.000000
+  ----------------------------
+  Free energy:      -0.063098
+  Extrapolated:     -0.062770
+
+dipole moment: (-0.000003, -0.000003, -0.000003)  # |e|*Ang
+
+Total magnetic moment: (0.000000, 0.000000, 0.999931)
+
+Local magnetic moments
+|        x |        y |        z |
+|----------|----------|----------|
+| 0.000000 | 0.000000 | 0.251617 |  # Cu   0
+
+
+
+Fermi level: -4.399
+Eigenvalues  # (at kpt = [0.000, 0.000, 0.000])
+| band index |      eig [eV] | occ [0-1] |      eig [eV] | occ [0-1] |
+|------------|---------------|-----------|---------------|-----------|
+|          0 |        -5.011 |     1.000 |        -4.844 |     1.000 |
+|          1 |        -5.011 |     1.000 |        -4.844 |     1.000 |
+|          2 |        -5.011 |     1.000 |        -4.844 |     1.000 |
+|          3 |        -5.011 |     1.000 |        -4.844 |     1.000 |
+|          4 |        -5.011 |     1.000 |        -4.844 |     1.000 |
+|          5 |        -4.972 |     1.000 |        -4.037 |     0.001 |
+|          6 |        -0.923 |     0.000 |        -0.154 |     0.000 |
+|          7 |        -0.921 |     0.000 |        -0.148 |     0.000 |
+|          8 |        -0.919 |     0.000 |        -0.139 |     0.000 |
+
+
+Gap: 0.807 eV
+Transition (v -> c):
+  (s=1, k=0, n=4, [0.00, 0.00, 0.00]) -> (s=1, k=0, n=5, [0.00, 0.00, 0.00])
+No difference between direct/indirect transitions
+vacuum-level: 0.040  # V
+
+timing:  # [seconds]
+  Total: 270.884  # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Init:    2.825  # ╸
+  SCF:   263.775  # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸

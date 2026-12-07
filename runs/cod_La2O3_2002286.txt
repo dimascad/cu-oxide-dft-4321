@@ -1,0 +1,255 @@
+  __  _  _
+ | _ |_)|_||  |
+ |__||  | ||/\| - 26.7.0
+
+User:   <user>@<host>
+Date:   Fri Nov 27 11:10:24 2026
+Arch:   arm64
+Pid:    26565
+CWD:    ~/dft_runs
+units:  Angstrom and eV
+cores:  1
+OpenMP: False
+
+Versions:
+  Python: 3.12.12
+  ASE:    3.29.0
+  Numpy:  2.5.3
+  Scipy:  1.18.1
+  Libxc:  7.1.2
+
+Paths:
+  gpaw:  ~/venvs/gpaw/lib/python3.12/site-packages/gpaw
+  _gpaw: ~/venvs/gpaw/lib/python3.12/site-packages/
+        _gpaw.cpython-312-darwin.so
+  ase:   ~/venvs/gpaw/lib/python3.12/site-packages/ase
+  numpy: ~/venvs/gpaw/lib/python3.12/site-packages/numpy
+  scipy: ~/venvs/gpaw/lib/python3.12/site-packages/scipy
+
+Git-hashes:
+
+OMP_NUM_THREADS: 1
+
+
+Environment variables:
+  GPAW_CPUPY:          False
+  GPAW_DEBUG:          False
+  GPAW_MPI_BACKEND:    serial
+  GPAW_MPI_OPTIONS:    None
+  GPAW_NO_C_EXTENSION: False
+  GPAW_NO_GPU_MPI:     False
+  GPAW_TRACE:          False
+  GPAW_USE_GPUS:       False
+
+Input parameters:
+  mode=PW(ecut=400.0),
+  convergence={'density': 1e-05},
+  kpts=MonkhorstPack(size=array([6, 6, 4])),
+  maxiter=300,
+  occupations=Occupations(name='fermi-dirac', width=0.05),
+  spinpol=False,
+  xc=XC(name='PBE')
+
+Diagonalizing LCAO Hamiltonian
+Converting LCAO to pw mode
+                       
+                       
+                       
+                       
+         O             
+         O   La        
+                       
+                       
+       O La  O         
+                       
+             O         
+       O               
+                       
+                       
+                       
+                       
+
+Atoms  # Å, Bohr magnetons
+|   | symbol |         x |        y |        z |    initial magnetic moments |
+|---|--------|-----------|----------|----------|-----------------------------|
+| 0 |     La | -0.000197 | 2.273315 | 1.434397 | ( 0.0000,  0.0000,  0.0000) |
+| 1 |     La |  1.968847 | 1.136487 | 4.695503 | ( 0.0000,  0.0000,  0.0000) |
+| 2 |     La |  1.968847 | 1.136487 | 4.499347 | ( 0.0000,  0.0000,  0.0000) |
+| 3 |     La | -0.000197 | 2.273315 | 1.630553 | ( 0.0000,  0.0000,  0.0000) |
+| 4 |      O |  0.000000 | 0.000000 | 0.000000 | ( 0.0000,  0.0000,  0.0000) |
+| 5 |      O |  0.000000 | 0.000000 | 3.064950 | ( 0.0000,  0.0000,  0.0000) |
+| 6 |      O | -0.000197 | 2.273315 | 3.917006 | ( 0.0000,  0.0000,  0.0000) |
+| 7 |      O |  1.968847 | 1.136487 | 2.212894 | ( 0.0000,  0.0000,  0.0000) |
+| 8 |      O |  1.968847 | 1.136487 | 0.852056 | ( 0.0000,  0.0000,  0.0000) |
+| 9 |      O | -0.000197 | 2.273315 | 5.277844 | ( 0.0000,  0.0000,  0.0000) |
+
+
+Unit cell  # Å
+| periodic |         x |        y |        z |  lengths |     angles |
+|----------|-----------|----------|----------|----------|------------|
+|      yes |  3.937300 | 0.000000 | 0.000000 | 3.937300 |  90.000000 |
+|      yes | -1.968650 | 3.409802 | 0.000000 | 3.937300 |  90.000000 |
+|      yes |  0.000000 | 0.000000 | 6.129900 | 6.129900 | 120.000000 |
+
+
+Number of symmetries: 4
+Symmetry operations  # r_c * U_cc + t_c -> r_c
+|   | kind |            matrix            |
+|---|------|------------------------------|
+| 0 |  E   |  1, 0, 0,  0, 1, 0,  0, 0, 1 |
+| 1 |  C2  |  0, 1, 0,  1, 0, 0,  0, 0,-1 |
+| 2 |  σ   |  0,-1, 0, -1, 0, 0,  0, 0, 1 |
+| 3 |  i   | -1, 0, 0,  0,-1, 0,  0, 0,-1 |
+
+BZ-sampling:
+  Number of BZ points: 144
+  Number of IBZ points: 42
+
+  Monkhorst-Pack size: [6, 6, 4]
+  Monkhorst-Pack shift: [0, 0, 0]
+
+K-points  # in reciprocal-cell coordinates
+|     |                                coordinates |     weight |
+|-----|--------------------------------------------|------------|
+|   0 | (  0.08333333,  -0.08333333,  -0.37500000) | 0.01388889 |
+|   1 | (  0.08333333,  -0.08333333,  -0.12500000) | 0.01388889 |
+|   2 | (  0.08333333,  -0.08333333,   0.12500000) | 0.01388889 |
+|   3 | (  0.08333333,  -0.08333333,   0.37500000) | 0.01388889 |
+|   4 | (  0.08333333,   0.08333333,   0.12500000) | 0.02777778 |
+|   5 | (  0.08333333,   0.08333333,   0.37500000) | 0.02777778 |
+|   6 | (  0.25000000,  -0.25000000,  -0.37500000) | 0.01388889 |
+|   7 | (  0.25000000,  -0.25000000,  -0.12500000) | 0.01388889 |
+|   8 | (  0.25000000,  -0.25000000,   0.12500000) | 0.01388889 |
+|   9 | (  0.25000000,  -0.25000000,   0.37500000) | 0.01388889 |
+| ... |                                            |            |
+|  41 | (  0.41666667,   0.41666667,   0.37500000) | 0.02777778 |
+
+Plane wave coefficients: 1513
+Cutoff: 400.0 eV
+
+Spin-components: 1 (collinear spins)
+Bands:           52
+Projectors:      62
+Spin-degeneracy: 2
+Datatype:        complex128
+
+Memory:
+  Storage: CPU
+  Wave functions: 52_835_328 bytes (52_835_328 per core)
+  Projectors: 39_626_496 bytes (39_626_496 per core)
+
+Parallelization:
+  kpt:    1
+  domain: 1
+  band:   1
+
+Density:
+  Valence electrons: 80.0
+  Components: 1
+  Grid points: [20 20 30]
+  Charge: 0.0  # |e|
+
+Potential:
+  Grid points: [20 20 30]
+
+species:
+  La:
+    name:    Lanthanum
+    id:      6fe458aca68cdbc91e6401bc92ab650d
+    Z:       57.0
+    valence: 11
+    core:    46
+    charge:  0.0  # [|e|]
+    file:    ~/venvs/gpaw/lib/python3.12/site-packages/gpaw_data/setups/La.PBE.gz
+    compensation charges:
+      type: gauss
+      rc: 0.35  # [Å]
+      lmax: 2
+    cutoffs:
+      filter: 1.17  # [Å]
+      core: 2.19  # [Å]
+    projectors
+    | kind |    occ | energy [eV] | rcut [Å] |
+    |------|--------|-------------|----------|
+    |   5s |  2.000 |     -38.923 |    1.164 |
+    |   6s |  2.000 |      -3.679 |    1.164 |
+    |   5p |  6.000 |     -22.400 |    1.164 |
+    |   6p |  0.000 |      -1.352 |    1.164 |
+    |   5d |  1.000 |      -3.090 |    1.164 |
+    |   4f |  0.000 |      -4.340 |    1.164 |
+    |    d |        |      24.122 |    1.164 |
+    |    f |        |      22.872 |    1.164 |
+  
+    Using partial waves for La as LCAO basis
+
+  O:
+    name:    Oxygen
+    id:      32ecd46bf208036f09c70b0ec9a88b78
+    Z:       8.0
+    valence: 6
+    core:    2
+    charge:  0.0  # [|e|]
+    file:    ~/venvs/gpaw/lib/python3.12/site-packages/gpaw_data/setups/O.PBE.gz
+    compensation charges:
+      type: gauss
+      rc: 0.21  # [Å]
+      lmax: 2
+    cutoffs:
+      filter: 1.17  # [Å]
+      core: 0.83  # [Å]
+    projectors
+    | kind |    occ | energy [eV] | rcut [Å] |
+    |------|--------|-------------|----------|
+    |   2s |  2.000 |     -23.961 |    0.688 |
+    |   2p |  4.000 |      -9.029 |    0.598 |
+    |    s |        |       3.251 |    0.688 |
+    |    p |        |      18.182 |    0.598 |
+    |    d |        |       0.000 |    0.619 |
+  
+    Using partial waves for O as LCAO basis
+
+Reference energy: -936697.604691  # eV
+
+eigensolver:
+  PPCG
+  Converge bands: occupied
+  niter=2
+  
+density mixing:
+  MSR1-Mixer
+  Pratt-step length: 0.05
+  Maximum mixing coefficient: 0.75
+  Old densities: 10
+  SVD Regularization: 0.005
+  Good broyden scale: 1.0
+  Trust region scale: 1.0
+  Backstep threshold: 4.0
+  History deletion threshold: 6.0
+  Fourier metric: weight=20.0, sigma=0.015
+  
+occupation numbers:
+  Fermi-Dirac:
+    width: 0.0500  # eV
+  
+
+poisson solver:
+  ecut: 3200.0  # eV
+
+xc functional:
+  name: PBE with 2 nearest neighbor stencil
+
+Initialization done in: 42.980 s
+
+convergence criteria:
+- Maximum integral of absolute [dens]ity change: 1e-05 electrons / valence electron
+- Maximum [total energy] change in last 3 cyles: 0.0005 eV / valence electron
+- Maximum integral of absolute [eigenst]ate change: 4e-08 eV^2 / valence electron
+maximum number of iterations: 300
+
+
+timing:  # [seconds]
+  Total: 46.774  # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Init:  42.980  # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸
+  SCF:    3.526  # ━━━━╸
+
+Max RSS: 0.000  # MiB
