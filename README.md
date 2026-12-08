@@ -73,3 +73,13 @@ PBE, plane waves with a 400 eV cutoff, PAW datasets from GPAW, Fermi-Dirac smear
 ## Reference
 
 C.-Y. Liu, S. Zhang, D. Martinez, M. Li, T. P. Senftle, npj Comput. Mater. 6, 102 (2020), doi:10.1038/s41524-020-00371-x (MgO(100) benchmark).
+
+## Rerun a calculation from scratch
+
+Every large result comes from one command, `python jobs.py NAME` (files in `data/job_definitions/`). Names and the wall time each took on the Mac (one core) are listed in section 8 of the notebook, for example `bulk_Cu` (about 2 minutes), `vac_clean` (MgO slab with an O vacancy, 2.4 hours), `hemslab_bulkFe` (hematite with Cu at the best site, 5.9 hours).
+
+- Laptop or workstation: `sh rerun/run_job.sh NAME`
+- Cluster (SLURM): `sbatch rerun/run_job_slurm.sh NAME` (template, edit the account and module lines)
+- Colab: set `RUN_JOB = True` and `JOB = 'NAME'` in section 8 of the notebook. It runs in the background, writes to Google Drive and compares the energy with the saved one.
+
+The result file `res_NAME.json` should match `data/res_NAME.json` to within about 0.01 eV in the energy.
