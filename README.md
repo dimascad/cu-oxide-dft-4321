@@ -8,7 +8,7 @@ Question: can an oxide surface hold Cu from molten steel more strongly than Cu d
 
 1. **In Colab (about 10 minutes).** Click the badge above and choose Runtime > Run all. The first cell installs GPAW and ASE, the second clones this repo.
 2. **Locally.** Download `Cu_Capstone_Reproduce.ipynb` and `cu_capstone_data.zip` (or clone this repo), run `pip install ase gpaw jupyter`, and open the notebook. With the repo cloned the zip is not needed.
-3. **Read the results without running anything.** [`Cu_Capstone_Reproduce_executed.ipynb`](Cu_Capstone_Reproduce_executed.ipynb) is the same notebook with all outputs saved, so GitHub shows every number and figure. It was run with `RUN_WARM = True`, so it also shows the warm-restart results (see section 5 of that file for the times and the match with the Mac logs).
+3. **Read the results without running anything.** [`Cu_Capstone_Reproduce_executed.ipynb`](Cu_Capstone_Reproduce_executed.ipynb) is the same notebook with all outputs saved, so GitHub shows every number and figure. It was run with `RUN_WARM = True`, so it also shows the warm-restart results (Cu atom 47 s, MgO(100) slab 17 min, slab + Cu 17 min on one laptop core; all three within 0.0004 eV of the Mac logs).
 
 Every slide number is printed with `matches slide: PASS` or `FAIL` next to it.
 
