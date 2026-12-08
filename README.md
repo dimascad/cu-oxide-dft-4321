@@ -8,7 +8,7 @@ Question: can an oxide surface hold Cu from molten steel more strongly than Cu d
 
 1. **In Colab (about 10 minutes).** Click the badge above and choose Runtime > Run all. The first cell installs GPAW and ASE, the second clones this repo.
 2. **Locally.** Download `Cu_Capstone_Reproduce.ipynb` and `cu_capstone_data.zip` (or clone this repo), run `pip install ase gpaw jupyter`, and open the notebook. With the repo cloned the zip is not needed.
-3. **Read the results without running anything.** [`Cu_Capstone_Reproduce_executed.ipynb`](Cu_Capstone_Reproduce_executed.ipynb) is the same notebook with all outputs saved, so GitHub shows every number and figure. It was run with `RUN_WARM = True`, so it also shows the warm-restart results (Cu atom 51 s, MgO(100) slab 16 min, slab + Cu 24 min on a heavily loaded laptop; all three within 0.001 eV of the Mac logs).
+3. **Read the results without running anything.** [`Cu_Capstone_Reproduce_executed.ipynb`](Cu_Capstone_Reproduce_executed.ipynb) is the same notebook with all outputs saved, so GitHub shows every number and figure. It was run with `RUN_WARM = True`, so it also shows the warm-restart results (see section 5 of that file for the times and the match with the Mac logs).
 
 Every slide number is printed with `matches slide: PASS` or `FAIL` next to it.
 
@@ -24,19 +24,36 @@ Every slide number is printed with `matches slide: PASS` or `FAIL` next to it.
 
 Sections 5 and 7 are off by default so that Run all finishes in minutes.
 
-## Cost of the large calculations (one core, Apple laptop, wall time from the logs)
+## Cost of the large calculations
 
-| Calculation | Hours |
-|---|---|
-| MgO(100) slab + Cu, relaxed | 1.8 |
-| MgO(100) slab, Cu atom and bulk setup (whole benchmark set) | 2.8 |
-| Fe2O3(0001) clean slab | 5.6 |
-| Fe2O3(0001) + Cu, best site (Fe bilayer) | 5.9 |
-| Fe2O3(0001) + Cu, atop Fe | 9.7 |
-| Fe-substituted MgO + Cu | 10.2 |
-| O-terminated Fe2O3(0001) clean | 22.8 |
+Total job wall time on one Mac core, taken from `wall_s` in the `res_*.json` files (`pw_all_result.json` for MgO). Each includes the geometry relaxation.
+
+| Calculation | JSON file | Hours |
+|---|---|---|
+| MgO(100) benchmark set: clean slab, slab + Cu, Cu atom | `pw_all_result.json` | 2.8 |
+| Fe2O3(0001) clean slab | `res_hemslab_clean.json` | 5.6 |
+| Fe2O3(0001) + Cu, best site (Fe bilayer) | `res_hemslab_bulkFe.json` | 5.9 |
+| Fe2O3(0001) + Cu, atop Fe | `res_hemslab_top.json` | 9.7 |
+| Fe-substituted MgO + Cu | `res_FeMgO_Cu.json` | 10.2 |
+| O-terminated Fe2O3(0001) clean | `res_hemO_clean.json` | 22.8 |
 
 These are the reason the notebook loads the stored energies for the large slabs and offers the warm restart as the check.
+
+## Which numbers are on which slide
+
+Slide numbers refer to the final talk: 1 objective, 2 where this comes from (Ellingham), 3 variables, 4 strategy, 5 activity and carbon, 6 model description, 7 E_trap results, 8 hematite surface free energy vs oxygen potential, 9 host screen and CALPHAD, 10 mechanisms and why these oxides, 11 assessment of the approach, 12 assessment of the model, 13 references.
+
+| Slide | Numbers | Notebook section |
+|---|---|---|
+| 4, 5 | kT ln(1/a_Cu) = 0.57 eV; oxygen levels Delta mu_O = -2.23, -3.89, -6.39 eV | 1.3, 2.3 |
+| 7 | E_trap on every surface (Fig. 5); MgO(100) -0.90 / +2.58 / +3.15 eV; Fe2O3 Fe-bilayer -2.25 / +1.23 / +1.80 eV (Table 4); Cu-O 2.04 A (Fig. 6) | 2.1, 2.3, 2.4, 6 |
+| 8 | Surface free energies 1.46, 5.21, 7.03, 9.76 J/m2; crossover +1.20 eV, about 3e18 atm (Table 5, Fig. 7) | 2.4 |
+| 9 | Delafossite screen (Fig. 8, kJ per Cu) | 2.6 |
+| 9 | CALPHAD phases and L_Cu (Table 6) | input from senior design, not recomputed here |
+| 10 | CuCrO2 -30 kJ per Cu; best hematite site +1.80 eV | 2.6, 2.3 |
+| 11 | -0.90 eV vs +2.58 eV; atop Fe +2.66 eV, Fe bilayer +1.23 eV | 2.1, 2.3 |
+| 12 | Liu comparison: -0.90 vs -1.16 eV, cell 6.005 vs 8.414 A, 0.26 eV gap (Table 8); convergence shifts; Cu cohesive energy 3.48 eV | 1.2, 2.1, 2.2 |
+| not on a slide | Cu:Fe site ratio, O-vacancy and adatom energies, spinel formation energies (backup material) | 2.5, 2.6 |
 
 ## Files
 
